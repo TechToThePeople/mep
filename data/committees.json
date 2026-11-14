@@ -20,16 +20,16 @@
 	"JURI": "Legal Affairs",
 	"LIBE": "Civil Liberties, Justice and Home Affairs",
 	"AFCO": "Constitutional Affairs",
-	"FEMM": "Women's Rights and Gender Equality",
+	"FEMM": "Women’s Rights and Gender Equality",
 	"PETI": "Petitions",
 	"BECA": "Beating Cancer",
 	"COVI": "COVID-19 pandemic: lessons learned and recommendations for the future",
 	"ING2": "Special Committee on foreign interference in all democratic processes in the European Union, including disinformation, and the strengthening of integrity, transparency and accountability in the European Parliament",
-  "SANT": "Subcommittee on Public Health",
+	"SANT": "Subcommittee on Public Health",
 	"INGE": "Foreign Interference in all Democratic Processes in the European Union, including Disinformation",
 	"AIDA": "Artificial Intelligence in a Digital Age",
 	"ANIT": "Protection of Animals during Transport",
 	"PEGA": "Use of Pegasus and equivalent surveillance spyware",
-  "EUDS": "Special Committee on the European Democracy Shield",
-  "HOUS":"Special Committee on the Housing Crisis in the European Union"
+	"EUDS": "Special Committee on the European Democracy Shield",
+	"HOUS": "Special Committee on the Housing Crisis in the European Union"
 }

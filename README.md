@@ -32,7 +32,6 @@ Both entry points are executable, so `./data.js` and `./site.js` are enough.
 For metadata updates and data inspection
 
 * `node script/eugroup.js` — update `data/eugroup.json` from `data/eugroup.json` and download logos and icons to `img/group`
-* `node script/update-committees.js` — update `data/comittees.json` from eu website
-* `node script/update-delegations.js` — update `data/delegations.json` from eu website
+* `./data.js bodies` — update `data/committees.json` and `data/delegations.json` from the EP open data API
 * `node script/constituencies.js` — extract constituencies data to `data/mep_regions.csv` and `data/regions.csv`
 * `node script/csv2json.js data/meps.csv > meps.json` — convert `data/meps.csv` to json

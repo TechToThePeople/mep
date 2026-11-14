@@ -21,13 +21,11 @@
 
 const fs = require("fs");
 const path = require("path");
-const fetch = require("node-fetch");
 
-const API = "https://data.europarl.europa.eu/api/v2";
+const { get } = require("../lib/europarl");
+
 const DEST = path.resolve(__dirname, "../data/opendata.json");
 const PAGE = 100;
-const DELAY = 250; // the API rate-limits bursts; stay well under it
-const USER_AGENT = "mep-list-1.0.0 (+https://mep.techtothepeople.org)";
 
 // Values of the human-sex authority table. NAP/NKN/NST mean unknown, not a sex.
 const SEXES = { FEMALE: "F", MALE: "M" };
@@ -50,8 +48,6 @@ const ROLES = {
 // abbreviation -> full name, for both committees and delegations
 const NAMES = Object.assign({}, require("../data/committees.json"), require("../data/delegations.json"));
 
-const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-
 const toGenderMap = function(lists) {
 	const map = {};
 	Object.entries(lists).forEach(function([gender, ids]) {
@@ -59,20 +55,6 @@ const toGenderMap = function(lists) {
 		ids.forEach(function(id) { map[id] = SEXES[gender]; });
 	});
 	return map;
-};
-
-const get = async function(url, attempt) {
-	attempt = attempt || 1;
-	const res = await fetch(url, { headers: { Accept: "application/ld+json", "User-Agent": USER_AGENT } });
-	await sleep(DELAY);
-	if (res.status === 429 && attempt <= 3) {
-		console.log("[openData] rate limited, retrying (%d)", attempt);
-		await sleep(2000 * attempt);
-		return get(url, attempt + 1);
-	}
-	if (res.status === 204) return null; // empty result
-	if (!res.ok) throw new Error("HTTP " + res.status + " for " + url);
-	return res.json();
 };
 
 const collectGenders = async function() {
