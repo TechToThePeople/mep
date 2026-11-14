@@ -4,7 +4,7 @@
 // Data pipeline: fetch the EP/parltrack sources and rebuild data/meps.json.
 //   node data.js           every step below, in order
 //   node data.js <task>    one step: download, decompress, inout, mepid,
-//                          transform, addLang, alias, stamp, genderify
+//                          openData, transform, addLang, alias, stamp, genderify
 //
 // The full run ends by writing data/updated.txt, the date the site shows.
 // Partial runs deliberately leave it alone.
@@ -40,6 +40,7 @@ const tasks = {
 	},
 
 	mepid: (cb) => require("./script/update-meps.js")(cb),
+	openData: (cb) => require("./script/open-data.js")(cb),
 	inout: (cb) => require("./script/inout.js")(cb),
 	transform: (cb) => require("./script/transform.js")(cb),
 	addLang: (cb) => require("./script/addLang.js")(cb),
@@ -69,7 +70,7 @@ const tasks = {
 };
 
 const groups = {
-	all: ["download", "decompress", "inout", "mepid", "transform", "addLang", "alias", "stamp"],
+	all: ["download", "decompress", "inout", "mepid", "openData", "transform", "addLang", "alias", "stamp"],
 };
 
 dispatch(tasks, groups).catch((err) => {

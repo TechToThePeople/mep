@@ -75,6 +75,17 @@ const incoming = Object.values(inout).reduce(function(g,r){
 },{});
 
 // EP inout is the source of truth: an incoming MEP is active whatever parltrack says
+// Committees/delegations from the EP open data snapshot (script/open-data.js),
+// filled in for the MEPs parltrack does not have. Loaded by the queue below.
+let opendataMembers = {};
+
+// open data memberships in the shape parltrack uses
+const fromOpenData = function(list) {
+	return (list || []).map(function(m) {
+		return { Organization: m.name, abbr: m.abbr, start: m.start, end: "9", role: m.role };
+	});
+};
+
 const with_inout = function(r, io, mep) {
 	r = r || {};
 	const ended = function(v) { return v.end?.[0] !== "9"; };
@@ -96,7 +107,8 @@ const with_inout = function(r, io, mep) {
 			country: iso2country[mep.country] || mep.country,
 			term: io.leg,
 		}],
-		Committees: r.Committees || [],
+		Committees: r.Committees || fromOpenData((opendataMembers[io.id] || {}).committees),
+		Delegations: r.Delegations || fromOpenData((opendataMembers[io.id] || {}).delegations),
 	};
 };
 
@@ -143,6 +155,7 @@ const main = module.exports = async function main(fn) {
 	// counters
 	let processed = 0;
 	let total = 0;
+	let genderConflicts = 0;
 
 	// output
 	const abbreviations = {}; // for collection
@@ -161,6 +174,28 @@ const main = module.exports = async function main(fn) {
 			console.log("[transform] gender loaded");
 			next();
 		}));
+	});
+
+	// load the EP open data snapshot (script/open-data.js): genders for everyone,
+	// committees/delegations for the MEPs parltrack does not have. Genders are
+	// lower precedence than the manual csv above, higher than parltrack's field.
+	q.push(function(next){
+		let data = {};
+		try {
+			data = JSON.parse(fs.readFileSync(path.resolve(__dirname,"../data/opendata.json")));
+		} catch {
+			console.log("[transform] no open data, skipping");
+			return next();
+		}
+		opendataMembers = data.members || {};
+		let added = 0;
+		Object.entries(data.genders || {}).forEach(function([id, g]){
+			if (gender[id]) return;
+			gender[id] = g;
+			added++;
+		});
+		console.log("[transform] open data: %d genders, %d member records", added, Object.keys(opendataMembers).length);
+		next();
 	});
 
   const twitterQA = (id,screenname,source) => {
@@ -204,19 +239,6 @@ process.exit(1);
 			next();
 	});
 
-	// load extra_csv for twitter
-
-	false && q.push(function(next){
-		fs.createReadStream(path.resolve(__dirname,"../data/mirror/extra_csv.csv")).pipe(xsv({ sep: "," }).on("data", function(r){
-			if (r.SCREEN_NAME[0] !== "@") return;
-      twitterQA(r["EP id"],r.SCREEN_NAME.substr(1),"extra_csv");
-			twitter[r["EP id"]] = r.SCREEN_NAME.substr(1).toLowerCase();
-		}).on("end", function(){
-			console.log("[transform] extra_csv loaded");
-			next();
-		}));
-	});
-	
 	// load epnews for twitter accounts
 	q.push(function(next){
 		require("../data/mirror/epnewshub.json").data.items.forEach(function(r){
@@ -284,6 +306,7 @@ process.exit(1);
 					((r.Twitter && r.Twitter[0]) ? r.Twitter[0].replace(/^(https?:\/\/)?((mobile\.|www\.|www-)?twitter\.com\/)?(@|%40)?([A-Za-z0-9_]+)([\/\?]+.*)?/,"$5") : "").toLowerCase(),"europarl");
 
 				// assemble data
+				if (r.Gender && gender[r.UserID] && r.Gender !== gender[r.UserID]) genderConflicts++;
 				const data = {
 					meta: r.meta,
 					CV: r.CV, // ← this makes the file really big. is it needed? FIXME
@@ -534,6 +557,7 @@ console.log("missing",d);
 
 	// run queue
 	q.run(function(){
+		if (genderConflicts) console.log("[transform] %d genders differ from parltrack, using csv/open data", genderConflicts);
 		console.log("[transform] done");
 		fn(null, processed);
 	});

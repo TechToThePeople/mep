@@ -1,0 +1,1710 @@
+{
+	"genders": {
+		"840": "M",
+		"1294": "M",
+		"1909": "M",
+		"1917": "M",
+		"1927": "M",
+		"2152": "M",
+		"2268": "M",
+		"2341": "M",
+		"4267": "M",
+		"4289": "F",
+		"4395": "M",
+		"4746": "M",
+		"5392": "F",
+		"5565": "M",
+		"5729": "F",
+		"5736": "M",
+		"22418": "F",
+		"22858": "F",
+		"23699": "F",
+		"23781": "M",
+		"23788": "M",
+		"23816": "M",
+		"23868": "F",
+		"24922": "M",
+		"24942": "F",
+		"25758": "F",
+		"28122": "M",
+		"28150": "F",
+		"28223": "M",
+		"28226": "M",
+		"28229": "M",
+		"28298": "F",
+		"28307": "M",
+		"28347": "M",
+		"28390": "F",
+		"28399": "M",
+		"28400": "M",
+		"28419": "M",
+		"28615": "M",
+		"28617": "F",
+		"30123": "M",
+		"30482": "M",
+		"33998": "M",
+		"34232": "M",
+		"36392": "M",
+		"37312": "F",
+		"37324": "F",
+		"38511": "M",
+		"38542": "M",
+		"39725": "M",
+		"40224": "M",
+		"40599": "F",
+		"58766": "M",
+		"72779": "F",
+		"86057": "M",
+		"86793": "F",
+		"88552": "M",
+		"88882": "M",
+		"91636": "F",
+		"94649": "F",
+		"95074": "M",
+		"96653": "F",
+		"96668": "M",
+		"96675": "F",
+		"96681": "F",
+		"96697": "M",
+		"96709": "M",
+		"96711": "M",
+		"96752": "M",
+		"96756": "F",
+		"96761": "M",
+		"96780": "F",
+		"96787": "M",
+		"96791": "F",
+		"96808": "M",
+		"96810": "M",
+		"96811": "F",
+		"96812": "M",
+		"96826": "M",
+		"96830": "F",
+		"96833": "M",
+		"96932": "F",
+		"96933": "M",
+		"96934": "F",
+		"96936": "M",
+		"96940": "M",
+		"96998": "F",
+		"97236": "F",
+		"97399": "M",
+		"97968": "M",
+		"98219": "F",
+		"98341": "F",
+		"98582": "M",
+		"99878": "M",
+		"99945": "F",
+		"101039": "M",
+		"101585": "M",
+		"103246": "M",
+		"103381": "F",
+		"106936": "M",
+		"107212": "M",
+		"110673": "F",
+		"111412": "M",
+		"112744": "M",
+		"112747": "F",
+		"112748": "F",
+		"113523": "M",
+		"118859": "F",
+		"119435": "M",
+		"119652": "M",
+		"122978": "F",
+		"123562": "M",
+		"124691": "M",
+		"124700": "F",
+		"124701": "M",
+		"124713": "M",
+		"124715": "M",
+		"124722": "M",
+		"124736": "F",
+		"124760": "M",
+		"124766": "M",
+		"124784": "M",
+		"124785": "F",
+		"124795": "M",
+		"124799": "F",
+		"124802": "M",
+		"124806": "M",
+		"124807": "M",
+		"124808": "M",
+		"124813": "M",
+		"124828": "M",
+		"124834": "M",
+		"124836": "F",
+		"124846": "F",
+		"124850": "M",
+		"124858": "M",
+		"124861": "F",
+		"124866": "M",
+		"124867": "M",
+		"124877": "F",
+		"124884": "M",
+		"124893": "M",
+		"124895": "M",
+		"124973": "M",
+		"124984": "F",
+		"124985": "M",
+		"125001": "M",
+		"125012": "M",
+		"125023": "F",
+		"125027": "M",
+		"125042": "M",
+		"125046": "M",
+		"125052": "M",
+		"125065": "F",
+		"125068": "M",
+		"125093": "M",
+		"125104": "F",
+		"125106": "M",
+		"125204": "M",
+		"125325": "M",
+		"125670": "M",
+		"126699": "M",
+		"127766": "M",
+		"128483": "M",
+		"129073": "M",
+		"130100": "F",
+		"130881": "F",
+		"131580": "M",
+		"135511": "F",
+		"183916": "F",
+		"185341": "F",
+		"185619": "M",
+		"185771": "M",
+		"187917": "M",
+		"188096": "M",
+		"188945": "M",
+		"189065": "F",
+		"190464": "M",
+		"190517": "M",
+		"190574": "M",
+		"190713": "M",
+		"191693": "F",
+		"192254": "F",
+		"193292": "F",
+		"197391": "F",
+		"197392": "F",
+		"197395": "F",
+		"197398": "M",
+		"197400": "F",
+		"197401": "F",
+		"197402": "M",
+		"197403": "M",
+		"197404": "F",
+		"197405": "M",
+		"197406": "F",
+		"197408": "F",
+		"197410": "M",
+		"197412": "M",
+		"197413": "M",
+		"197414": "M",
+		"197416": "M",
+		"197417": "M",
+		"197421": "F",
+		"197425": "M",
+		"197426": "M",
+		"197429": "F",
+		"197430": "M",
+		"197432": "M",
+		"197433": "F",
+		"197435": "F",
+		"197439": "M",
+		"197440": "F",
+		"197443": "M",
+		"197444": "F",
+		"197445": "M",
+		"197447": "F",
+		"197448": "M",
+		"197449": "M",
+		"197460": "M",
+		"197461": "F",
+		"197462": "M",
+		"197463": "M",
+		"197464": "F",
+		"197466": "F",
+		"197468": "F",
+		"197469": "F",
+		"197470": "F",
+		"197473": "M",
+		"197475": "F",
+		"197490": "F",
+		"197491": "F",
+		"197492": "M",
+		"197493": "M",
+		"197494": "F",
+		"197497": "M",
+		"197498": "M",
+		"197500": "M",
+		"197501": "M",
+		"197503": "M",
+		"197504": "M",
+		"197514": "M",
+		"197516": "M",
+		"197517": "M",
+		"197523": "M",
+		"197525": "F",
+		"197528": "M",
+		"197529": "F",
+		"197533": "F",
+		"197534": "M",
+		"197537": "M",
+		"197543": "M",
+		"197545": "M",
+		"197549": "F",
+		"197552": "F",
+		"197553": "F",
+		"197556": "M",
+		"197557": "M",
+		"197558": "M",
+		"197572": "F",
+		"197573": "F",
+		"197574": "M",
+		"197577": "M",
+		"197578": "F",
+		"197579": "F",
+		"197580": "F",
+		"197581": "F",
+		"197589": "F",
+		"197591": "F",
+		"197606": "M",
+		"197607": "M",
+		"197618": "F",
+		"197621": "M",
+		"197623": "M",
+		"197624": "M",
+		"197627": "F",
+		"197628": "M",
+		"197636": "M",
+		"197646": "M",
+		"197647": "M",
+		"197648": "M",
+		"197649": "M",
+		"197652": "F",
+		"197653": "M",
+		"197655": "M",
+		"197658": "M",
+		"197662": "M",
+		"197670": "M",
+		"197672": "M",
+		"197677": "M",
+		"197679": "F",
+		"197682": "M",
+		"197684": "M",
+		"197687": "M",
+		"197690": "M",
+		"197691": "F",
+		"197694": "M",
+		"197697": "F",
+		"197699": "F",
+		"197701": "M",
+		"197702": "F",
+		"197711": "F",
+		"197718": "M",
+		"197719": "F",
+		"197721": "M",
+		"197722": "M",
+		"197734": "M",
+		"197738": "F",
+		"197763": "M",
+		"197769": "M",
+		"197770": "M",
+		"197772": "F",
+		"197773": "M",
+		"197780": "M",
+		"197781": "M",
+		"197782": "M",
+		"197784": "F",
+		"197786": "F",
+		"197794": "F",
+		"197795": "M",
+		"197800": "M",
+		"197802": "M",
+		"197810": "M",
+		"197818": "M",
+		"197820": "M",
+		"197824": "M",
+		"197825": "M",
+		"197829": "M",
+		"197831": "M",
+		"197832": "F",
+		"197839": "M",
+		"197840": "F",
+		"197841": "M",
+		"197842": "F",
+		"197845": "F",
+		"197863": "F",
+		"197870": "F",
+		"198073": "F",
+		"198076": "F",
+		"198084": "F",
+		"198176": "M",
+		"198183": "M",
+		"198373": "F",
+		"198471": "M",
+		"198490": "M",
+		"199941": "F",
+		"200345": "M",
+		"201945": "M",
+		"202036": "F",
+		"202073": "M",
+		"202352": "M",
+		"204129": "F",
+		"204332": "M",
+		"204333": "M",
+		"204336": "F",
+		"204346": "M",
+		"204400": "M",
+		"204413": "M",
+		"204414": "F",
+		"204418": "F",
+		"204419": "M",
+		"204449": "M",
+		"206158": "F",
+		"208722": "F",
+		"210480": "F",
+		"213330": "M",
+		"214839": "F",
+		"218347": "M",
+		"219652": "M",
+		"220801": "F",
+		"220840": "M",
+		"220871": "M",
+		"220896": "M",
+		"220897": "F",
+		"220908": "M",
+		"229839": "M",
+		"230085": "F",
+		"233862": "M",
+		"236050": "F",
+		"236053": "F",
+		"237465": "M",
+		"239260": "M",
+		"244571": "M",
+		"245018": "M",
+		"245770": "F",
+		"247735": "F",
+		"249603": "F",
+		"249982": "M",
+		"251324": "M",
+		"251874": "M",
+		"256803": "F",
+		"256804": "M",
+		"256805": "F",
+		"256806": "M",
+		"256807": "M",
+		"256808": "M",
+		"256809": "M",
+		"256810": "M",
+		"256811": "M",
+		"256813": "M",
+		"256814": "F",
+		"256815": "M",
+		"256820": "M",
+		"256823": "M",
+		"256824": "M",
+		"256829": "M",
+		"256830": "F",
+		"256831": "F",
+		"256833": "F",
+		"256834": "F",
+		"256839": "F",
+		"256840": "M",
+		"256841": "M",
+		"256842": "M",
+		"256843": "F",
+		"256844": "F",
+		"256845": "M",
+		"256846": "M",
+		"256847": "F",
+		"256851": "M",
+		"256852": "F",
+		"256853": "F",
+		"256857": "F",
+		"256858": "M",
+		"256859": "F",
+		"256860": "M",
+		"256861": "F",
+		"256862": "F",
+		"256864": "M",
+		"256865": "F",
+		"256866": "F",
+		"256869": "M",
+		"256870": "F",
+		"256871": "F",
+		"256872": "M",
+		"256874": "F",
+		"256875": "M",
+		"256876": "F",
+		"256877": "F",
+		"256878": "F",
+		"256879": "M",
+		"256880": "F",
+		"256881": "F",
+		"256882": "F",
+		"256883": "M",
+		"256884": "M",
+		"256885": "M",
+		"256886": "F",
+		"256887": "M",
+		"256888": "M",
+		"256889": "F",
+		"256890": "M",
+		"256891": "M",
+		"256893": "M",
+		"256895": "M",
+		"256896": "F",
+		"256898": "M",
+		"256899": "F",
+		"256900": "M",
+		"256901": "M",
+		"256902": "F",
+		"256903": "M",
+		"256904": "F",
+		"256905": "M",
+		"256906": "F",
+		"256907": "M",
+		"256908": "M",
+		"256909": "M",
+		"256910": "M",
+		"256911": "M",
+		"256912": "F",
+		"256913": "F",
+		"256915": "F",
+		"256916": "M",
+		"256917": "F",
+		"256918": "F",
+		"256919": "M",
+		"256920": "F",
+		"256922": "F",
+		"256924": "F",
+		"256925": "F",
+		"256926": "F",
+		"256928": "M",
+		"256929": "M",
+		"256934": "M",
+		"256935": "F",
+		"256936": "M",
+		"256937": "F",
+		"256938": "M",
+		"256939": "M",
+		"256941": "M",
+		"256942": "M",
+		"256943": "F",
+		"256944": "M",
+		"256945": "F",
+		"256946": "F",
+		"256947": "M",
+		"256948": "M",
+		"256949": "M",
+		"256950": "M",
+		"256951": "F",
+		"256952": "M",
+		"256954": "F",
+		"256955": "F",
+		"256956": "F",
+		"256957": "F",
+		"256959": "M",
+		"256962": "M",
+		"256964": "F",
+		"256965": "M",
+		"256966": "M",
+		"256967": "M",
+		"256968": "F",
+		"256969": "M",
+		"256970": "F",
+		"256971": "M",
+		"256973": "M",
+		"256974": "F",
+		"256976": "F",
+		"256977": "F",
+		"256978": "M",
+		"256979": "M",
+		"256980": "F",
+		"256981": "M",
+		"256983": "F",
+		"256985": "M",
+		"256986": "M",
+		"256987": "F",
+		"256989": "M",
+		"256990": "F",
+		"256992": "F",
+		"256993": "F",
+		"256994": "F",
+		"256995": "M",
+		"256996": "M",
+		"256997": "F",
+		"256998": "F",
+		"256999": "F",
+		"257000": "M",
+		"257001": "F",
+		"257002": "M",
+		"257003": "F",
+		"257005": "M",
+		"257007": "M",
+		"257009": "F",
+		"257010": "M",
+		"257011": "F",
+		"257012": "F",
+		"257013": "F",
+		"257014": "F",
+		"257015": "M",
+		"257016": "M",
+		"257018": "M",
+		"257019": "M",
+		"257020": "F",
+		"257021": "M",
+		"257022": "F",
+		"257023": "M",
+		"257024": "F",
+		"257025": "M",
+		"257026": "M",
+		"257027": "M",
+		"257028": "M",
+		"257029": "M",
+		"257030": "M",
+		"257031": "M",
+		"257032": "F",
+		"257033": "M",
+		"257034": "F",
+		"257035": "F",
+		"257037": "M",
+		"257038": "F",
+		"257039": "F",
+		"257040": "M",
+		"257041": "M",
+		"257043": "F",
+		"257044": "M",
+		"257045": "M",
+		"257046": "F",
+		"257047": "M",
+		"257048": "M",
+		"257049": "F",
+		"257050": "M",
+		"257051": "M",
+		"257052": "M",
+		"257053": "F",
+		"257054": "M",
+		"257055": "F",
+		"257056": "M",
+		"257057": "M",
+		"257058": "M",
+		"257059": "M",
+		"257060": "M",
+		"257061": "F",
+		"257062": "M",
+		"257063": "F",
+		"257064": "F",
+		"257065": "M",
+		"257066": "M",
+		"257067": "M",
+		"257068": "M",
+		"257069": "F",
+		"257070": "M",
+		"257071": "F",
+		"257072": "M",
+		"257073": "M",
+		"257075": "F",
+		"257076": "M",
+		"257077": "F",
+		"257078": "M",
+		"257079": "M",
+		"257080": "M",
+		"257081": "M",
+		"257082": "F",
+		"257083": "M",
+		"257084": "F",
+		"257085": "M",
+		"257086": "M",
+		"257087": "M",
+		"257088": "F",
+		"257089": "F",
+		"257090": "F",
+		"257091": "M",
+		"257092": "F",
+		"257093": "M",
+		"257094": "M",
+		"257095": "F",
+		"257096": "M",
+		"257097": "M",
+		"257098": "F",
+		"257099": "M",
+		"257100": "M",
+		"257101": "F",
+		"257102": "M",
+		"257103": "M",
+		"257104": "M",
+		"257106": "M",
+		"257107": "M",
+		"257108": "M",
+		"257109": "M",
+		"257110": "M",
+		"257111": "M",
+		"257112": "M",
+		"257113": "F",
+		"257114": "M",
+		"257115": "M",
+		"257116": "F",
+		"257117": "M",
+		"257118": "M",
+		"257119": "M",
+		"257120": "F",
+		"257121": "M",
+		"257123": "F",
+		"257124": "M",
+		"257125": "M",
+		"257126": "M",
+		"257127": "F",
+		"257128": "F",
+		"257129": "M",
+		"257130": "F",
+		"257131": "F",
+		"257132": "M",
+		"257133": "M",
+		"257135": "F",
+		"257137": "M",
+		"257138": "M",
+		"257139": "F",
+		"257140": "F",
+		"257143": "F",
+		"257144": "M",
+		"257145": "M",
+		"257147": "M",
+		"257148": "M",
+		"257149": "F",
+		"257150": "M",
+		"257151": "F",
+		"257155": "M",
+		"257160": "M",
+		"257163": "M",
+		"257169": "F",
+		"257170": "M",
+		"257237": "F",
+		"257238": "M",
+		"257255": "M",
+		"257256": "M",
+		"257257": "M",
+		"257258": "M",
+		"257259": "M",
+		"257260": "M",
+		"257261": "M",
+		"257262": "F",
+		"257296": "F",
+		"257297": "M",
+		"257298": "M",
+		"257299": "F",
+		"257300": "M",
+		"257301": "F",
+		"257437": "F",
+		"257438": "F",
+		"257457": "F",
+		"257727": "M",
+		"260035": "M",
+		"260695": "M",
+		"260724": "M",
+		"261038": "M",
+		"261796": "F",
+		"261797": "M",
+		"262021": "F",
+		"267485": "M",
+		"270261": "M",
+		"270719": "M",
+		"272024": "M",
+		"275087": "F",
+		"276060": "F",
+		"277057": "F",
+		"277178": "F",
+		"277777": "M",
+		"278406": "M",
+		"278815": "M",
+		"280663": "M"
+	},
+	"members": {
+		"5565": {
+			"committees": [],
+			"delegations": []
+		},
+		"40224": {
+			"committees": [
+				{
+					"abbr": "REGI",
+					"name": "Regional Development",
+					"role": "Member",
+					"start": "2024-12-18"
+				},
+				{
+					"abbr": "INTA",
+					"name": "International Trade",
+					"role": "Member",
+					"start": "2025-01-20"
+				},
+				{
+					"abbr": "ITRE",
+					"name": "Industry, Research and Energy",
+					"role": "Substitute",
+					"start": "2025-03-20"
+				},
+				{
+					"abbr": "PETI",
+					"name": "Petitions",
+					"role": "Substitute",
+					"start": "2024-12-18"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-ME",
+					"name": "Delegation to the EU-Montenegro Stabilisation and Association Parliamentary Committee",
+					"role": "Substitute",
+					"start": "2024-12-18"
+				},
+				{
+					"abbr": "D-UK",
+					"name": "Delegation to the EU-UK Parliamentary Partnership Assembly",
+					"role": "Member",
+					"start": "2024-12-18"
+				}
+			]
+		},
+		"40599": {
+			"committees": [
+				{
+					"abbr": "SANT",
+					"name": "Subcommittee on Public Health",
+					"role": "Substitute",
+					"start": "2025-01-23"
+				},
+				{
+					"abbr": "FEMM",
+					"name": "Women's Rights and Gender Equality",
+					"role": "Member",
+					"start": "2024-12-16"
+				},
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Substitute",
+					"start": "2025-01-20"
+				},
+				{
+					"abbr": "ECON",
+					"name": "Economic and Monetary Affairs",
+					"role": "Member",
+					"start": "2024-12-16"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DPAP",
+					"name": "Delegation for relations with the Pan-African Parliament",
+					"role": "Member",
+					"start": "2024-12-16"
+				},
+				{
+					"abbr": "D-CN",
+					"name": "Delegation for relations with the People's Republic of China",
+					"role": "Substitute",
+					"start": "2024-12-02"
+				}
+			]
+		},
+		"130881": {
+			"committees": [
+				{
+					"abbr": "LIBE",
+					"name": "Civil Liberties, Justice and Home Affairs",
+					"role": "Substitute",
+					"start": "2025-11-21"
+				},
+				{
+					"abbr": "FEMM",
+					"name": "Women's Rights and Gender Equality",
+					"role": "Substitute",
+					"start": "2025-11-21"
+				},
+				{
+					"abbr": "DROI",
+					"name": "Human Rights",
+					"role": "Substitute",
+					"start": "2025-11-21"
+				},
+				{
+					"abbr": "AFET",
+					"name": "Foreign Affairs",
+					"role": "Member",
+					"start": "2025-11-24"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-US",
+					"name": "Delegation for relations with the United States",
+					"role": "Member",
+					"start": "2025-11-24"
+				},
+				{
+					"abbr": "DASE",
+					"name": "Delegation for relations with the countries of Southeast Asia and the Association of Southeast Asian Nations (ASEAN)",
+					"role": "Substitute",
+					"start": "2025-11-21"
+				}
+			]
+		},
+		"197504": {
+			"committees": [
+				{
+					"abbr": "AGRI",
+					"name": "Agriculture and Rural Development",
+					"role": "Member",
+					"start": "2025-10-23"
+				},
+				{
+					"abbr": "SANT",
+					"name": "Subcommittee on Public Health",
+					"role": "Member",
+					"start": "2026-03-10"
+				}
+			],
+			"delegations": []
+		},
+		"197841": {
+			"committees": [
+				{
+					"abbr": "AFCO",
+					"name": "Constitutional Affairs",
+					"role": "Substitute",
+					"start": "2024-12-11"
+				},
+				{
+					"abbr": "DEVE",
+					"name": "Development",
+					"role": "Member",
+					"start": "2024-12-16"
+				},
+				{
+					"abbr": "DROI",
+					"name": "Human Rights",
+					"role": "Member",
+					"start": "2024-12-16"
+				},
+				{
+					"abbr": "AFET",
+					"name": "Foreign Affairs",
+					"role": "Substitute",
+					"start": "2024-12-11"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DEPA",
+					"name": "Delegation to the Euronest Parliamentary Assembly",
+					"role": "Member",
+					"start": "2024-12-16"
+				},
+				{
+					"abbr": "D-MD",
+					"name": "Delegation to the EU-Moldova Parliamentary Association Committee",
+					"role": "Member",
+					"start": "2024-12-16"
+				}
+			]
+		},
+		"198471": {
+			"committees": [
+				{
+					"abbr": "PECH",
+					"name": "Fisheries",
+					"role": "Substitute",
+					"start": "2026-10-02"
+				},
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Substitute",
+					"start": "2026-10-02"
+				},
+				{
+					"abbr": "SANT",
+					"name": "Subcommittee on Public Health",
+					"role": "Substitute",
+					"start": "2026-10-02"
+				},
+				{
+					"abbr": "AGRI",
+					"name": "Agriculture and Rural Development",
+					"role": "Member",
+					"start": "2026-10-05"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-AL",
+					"name": "Delegation to the EU-Albania Stabilisation and Association Parliamentary Committee",
+					"role": "Member",
+					"start": "2026-10-05"
+				},
+				{
+					"abbr": "DSEE",
+					"name": "Delegation for relations with Bosnia and Herzegovina, and Kosovo",
+					"role": "Member",
+					"start": "2026-10-05"
+				},
+				{
+					"abbr": "D-MD",
+					"name": "Delegation to the EU-Moldova Parliamentary Association Committee",
+					"role": "Substitute",
+					"start": "2026-10-02"
+				}
+			]
+		},
+		"202352": {
+			"committees": [
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Substitute",
+					"start": "2026-11-10"
+				},
+				{
+					"abbr": "INTA",
+					"name": "International Trade",
+					"role": "Member",
+					"start": "2026-11-11"
+				}
+			],
+			"delegations": []
+		},
+		"249603": {
+			"committees": [
+				{
+					"abbr": "TRAN",
+					"name": "Transport and Tourism",
+					"role": "Member",
+					"start": "2024-12-16"
+				},
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Substitute",
+					"start": "2025-01-20"
+				},
+				{
+					"abbr": "EMPL",
+					"name": "Employment and Social Affairs",
+					"role": "Member",
+					"start": "2024-12-16"
+				},
+				{
+					"abbr": "INTA",
+					"name": "International Trade",
+					"role": "Member",
+					"start": "2024-12-16"
+				},
+				{
+					"abbr": "ECON",
+					"name": "Economic and Monetary Affairs",
+					"role": "Substitute",
+					"start": "2024-12-06"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DAND",
+					"name": "Delegation for relations with the countries of the Andean Community",
+					"role": "Substitute",
+					"start": "2025-01-20"
+				},
+				{
+					"abbr": "DLAT",
+					"name": "Delegation to the Euro-Latin American Parliamentary Assembly",
+					"role": "Member",
+					"start": "2024-12-16"
+				}
+			]
+		},
+		"260035": {
+			"committees": [
+				{
+					"abbr": "AGRI",
+					"name": "Agriculture and Rural Development",
+					"role": "Substitute",
+					"start": "2024-09-13"
+				},
+				{
+					"abbr": "FEMM",
+					"name": "Women's Rights and Gender Equality",
+					"role": "Member",
+					"start": "2024-10-14"
+				},
+				{
+					"abbr": "REGI",
+					"name": "Regional Development",
+					"role": "Substitute",
+					"start": "2025-12-15"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DACP",
+					"name": "Delegation to the ACP-EU Joint Parliamentary Assembly",
+					"role": "Member",
+					"start": "2024-10-07"
+				},
+				{
+					"abbr": "DPAC",
+					"name": "DPAC",
+					"role": "Member",
+					"start": "2024-10-07"
+				}
+			]
+		},
+		"260695": {
+			"committees": [
+				{
+					"abbr": "EMPL",
+					"name": "Employment and Social Affairs",
+					"role": "Substitute",
+					"start": "2026-06-12"
+				},
+				{
+					"abbr": "CULT",
+					"name": "Culture and Education",
+					"role": "Member",
+					"start": "2026-06-15"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DSEE",
+					"name": "Delegation for relations with Bosnia and Herzegovina, and Kosovo",
+					"role": "Member",
+					"start": "2026-06-15"
+				},
+				{
+					"abbr": "D-RS",
+					"name": "Delegation to the EU-Serbia Stabilisation and Association Parliamentary Committee",
+					"role": "Member",
+					"start": "2026-06-16"
+				},
+				{
+					"abbr": "DACP",
+					"name": "Delegation to the ACP-EU Joint Parliamentary Assembly",
+					"role": "Substitute",
+					"start": "2026-06-12"
+				},
+				{
+					"abbr": "DPAC",
+					"name": "DPAC",
+					"role": "Substitute",
+					"start": "2026-06-12"
+				}
+			]
+		},
+		"260724": {
+			"committees": [
+				{
+					"abbr": "AGRI",
+					"name": "Agriculture and Rural Development",
+					"role": "Member",
+					"start": "2024-10-07"
+				},
+				{
+					"abbr": "CONT",
+					"name": "Budgetary Control",
+					"role": "Substitute",
+					"start": "2025-07-03"
+				},
+				{
+					"abbr": "PECH",
+					"name": "Fisheries",
+					"role": "Substitute",
+					"start": "2025-01-21"
+				},
+				{
+					"abbr": "ECON",
+					"name": "Economic and Monetary Affairs",
+					"role": "Substitute",
+					"start": "2024-12-12"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-MK",
+					"name": "Delegation to the EU-North Macedonia Joint Parliamentary Committee",
+					"role": "Substitute",
+					"start": "2024-10-03"
+				},
+				{
+					"abbr": "D-AL",
+					"name": "Delegation to the EU-Albania Stabilisation and Association Parliamentary Committee",
+					"role": "Substitute",
+					"start": "2024-10-03"
+				}
+			]
+		},
+		"261038": {
+			"committees": [
+				{
+					"abbr": "FISC",
+					"name": "Tax Matters",
+					"role": "Member",
+					"start": "2025-05-21"
+				},
+				{
+					"abbr": "AGRI",
+					"name": "Agriculture and Rural Development",
+					"role": "Member",
+					"start": "2024-10-07"
+				},
+				{
+					"abbr": "ECON",
+					"name": "Economic and Monetary Affairs",
+					"role": "Member",
+					"start": "2024-10-21"
+				},
+				{
+					"abbr": "ITRE",
+					"name": "Industry, Research and Energy",
+					"role": "Substitute",
+					"start": "2026-04-27"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-IL",
+					"name": "Delegation for relations with Israel",
+					"role": "Substitute",
+					"start": "2024-10-03"
+				},
+				{
+					"abbr": "D-CA",
+					"name": "Delegation for relations with Canada",
+					"role": "Member",
+					"start": "2025-05-05"
+				}
+			]
+		},
+		"261796": {
+			"committees": [
+				{
+					"abbr": "EMPL",
+					"name": "Employment and Social Affairs",
+					"role": "Member",
+					"start": "2024-10-10"
+				},
+				{
+					"abbr": "PECH",
+					"name": "Fisheries",
+					"role": "Substitute",
+					"start": "2024-12-12"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DSAS",
+					"name": "Delegation for relations with the countries of South Asia",
+					"role": "Member",
+					"start": "2024-10-10"
+				},
+				{
+					"abbr": "DLAT",
+					"name": "Delegation to the Euro-Latin American Parliamentary Assembly",
+					"role": "Substitute",
+					"start": "2024-10-09"
+				}
+			]
+		},
+		"261797": {
+			"committees": [
+				{
+					"abbr": "SEDE",
+					"name": "Security and Defence",
+					"role": "Substitute",
+					"start": "2025-01-23"
+				},
+				{
+					"abbr": "INTA",
+					"name": "International Trade",
+					"role": "Member",
+					"start": "2024-10-10"
+				},
+				{
+					"abbr": "ITRE",
+					"name": "Industry, Research and Energy",
+					"role": "Substitute",
+					"start": "2024-10-09"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-TR",
+					"name": "Delegation to the EU-Türkiye Joint Parliamentary Committee",
+					"role": "Member",
+					"start": "2024-10-10"
+				},
+				{
+					"abbr": "D-ZA",
+					"name": "Delegation for relations with South Africa",
+					"role": "Substitute",
+					"start": "2024-10-09"
+				},
+				{
+					"abbr": "DSAS",
+					"name": "Delegation for relations with the countries of South Asia",
+					"role": "Substitute",
+					"start": "2024-10-09"
+				}
+			]
+		},
+		"262021": {
+			"committees": [
+				{
+					"abbr": "ECON",
+					"name": "Economic and Monetary Affairs",
+					"role": "Substitute",
+					"start": "2024-10-23"
+				},
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Member",
+					"start": "2025-01-20"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-AL",
+					"name": "Delegation to the EU-Albania Stabilisation and Association Parliamentary Committee",
+					"role": "Member",
+					"start": "2024-11-25"
+				},
+				{
+					"abbr": "D-TR",
+					"name": "Delegation to the EU-Türkiye Joint Parliamentary Committee",
+					"role": "Substitute",
+					"start": "2024-11-22"
+				}
+			]
+		},
+		"267485": {
+			"committees": [
+				{
+					"abbr": "REGI",
+					"name": "Regional Development",
+					"role": "Substitute",
+					"start": "2025-05-22"
+				},
+				{
+					"abbr": "PECH",
+					"name": "Fisheries",
+					"role": "Substitute",
+					"start": "2025-09-04"
+				},
+				{
+					"abbr": "TRAN",
+					"name": "Transport and Tourism",
+					"role": "Member",
+					"start": "2025-05-08"
+				},
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Substitute",
+					"start": "2026-01-13"
+				},
+				{
+					"abbr": "ECON",
+					"name": "Economic and Monetary Affairs",
+					"role": "Substitute",
+					"start": "2026-01-13"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-RU",
+					"name": "Delegation to the EU-Russia Parliamentary Cooperation Committee",
+					"role": "Member",
+					"start": "2025-09-08"
+				},
+				{
+					"abbr": "DLAT",
+					"name": "Delegation to the Euro-Latin American Parliamentary Assembly",
+					"role": "Member",
+					"start": "2025-07-08"
+				}
+			]
+		},
+		"270261": {
+			"committees": [
+				{
+					"abbr": "ECON",
+					"name": "Economic and Monetary Affairs",
+					"role": "Member",
+					"start": "2025-09-11"
+				},
+				{
+					"abbr": "EMPL",
+					"name": "Employment and Social Affairs",
+					"role": "Substitute",
+					"start": "2025-09-10"
+				},
+				{
+					"abbr": "JURI",
+					"name": "Legal Affairs",
+					"role": "Substitute",
+					"start": "2026-04-24"
+				}
+			],
+			"delegations": []
+		},
+		"270719": {
+			"committees": [
+				{
+					"abbr": "ECON",
+					"name": "Economic and Monetary Affairs",
+					"role": "Substitute",
+					"start": "2025-09-16"
+				},
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Member",
+					"start": "2025-10-06"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-ZA",
+					"name": "Delegation for relations with South Africa",
+					"role": "Substitute",
+					"start": "2025-09-16"
+				},
+				{
+					"abbr": "DPAP",
+					"name": "Delegation for relations with the Pan-African Parliament",
+					"role": "Substitute",
+					"start": "2025-11-11"
+				}
+			]
+		},
+		"272024": {
+			"committees": [
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Member",
+					"start": "2025-10-21"
+				},
+				{
+					"abbr": "CULT",
+					"name": "Culture and Education",
+					"role": "Member",
+					"start": "2025-12-15"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DCAS",
+					"name": "Delegation to the EU-Kazakhstan, EU-Kyrgyzstan, EU-Uzbekistan and EU-Tajikistan Parliamentary Cooperation Committees and for relations with Turkmenistan and Mongolia",
+					"role": "Member",
+					"start": "2025-12-18"
+				},
+				{
+					"abbr": "D-UK",
+					"name": "Delegation to the EU-UK Parliamentary Partnership Assembly",
+					"role": "Substitute",
+					"start": "2025-12-18"
+				},
+				{
+					"abbr": "DKOR",
+					"name": "Delegation for relations with the Korean Peninsula",
+					"role": "Substitute",
+					"start": "2025-12-18"
+				}
+			]
+		},
+		"275087": {
+			"committees": [
+				{
+					"abbr": "IMCO",
+					"name": "Internal Market and Consumer Protection",
+					"role": "Member",
+					"start": "2026-02-24"
+				},
+				{
+					"abbr": "REGI",
+					"name": "Regional Development",
+					"role": "Substitute",
+					"start": "2026-02-23"
+				},
+				{
+					"abbr": "ITRE",
+					"name": "Industry, Research and Energy",
+					"role": "Substitute",
+					"start": "2026-02-23"
+				},
+				{
+					"abbr": "PETI",
+					"name": "Petitions",
+					"role": "Member",
+					"start": "2026-09-14"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-AL",
+					"name": "Delegation to the EU-Albania Stabilisation and Association Parliamentary Committee",
+					"role": "Member",
+					"start": "2026-03-09"
+				},
+				{
+					"abbr": "DMED",
+					"name": "Delegation to the Parliamentary Assembly of the Union for the Mediterranean",
+					"role": "Member",
+					"start": "2026-03-09"
+				}
+			]
+		},
+		"276060": {
+			"committees": [
+				{
+					"abbr": "AGRI",
+					"name": "Agriculture and Rural Development",
+					"role": "Member",
+					"start": "2026-03-12"
+				},
+				{
+					"abbr": "AFCO",
+					"name": "Constitutional Affairs",
+					"role": "Substitute",
+					"start": "2026-03-04"
+				},
+				{
+					"abbr": "PECH",
+					"name": "Fisheries",
+					"role": "Substitute",
+					"start": "2026-03-11"
+				},
+				{
+					"abbr": "TRAN",
+					"name": "Transport and Tourism",
+					"role": "Member",
+					"start": "2026-03-09"
+				},
+				{
+					"abbr": "ITRE",
+					"name": "Industry, Research and Energy",
+					"role": "Member",
+					"start": "2026-03-09"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-CN",
+					"name": "Delegation for relations with the People's Republic of China",
+					"role": "Member",
+					"start": "2026-03-09"
+				},
+				{
+					"abbr": "DEEA",
+					"name": "Delegation for Northern cooperation and for relations with Switzerland and Norway and to the EU-Iceland Joint Parliamentary Committee and the European Economic Area (EEA) Joint Parliamentary Committee",
+					"role": "Substitute",
+					"start": "2026-03-04"
+				}
+			]
+		},
+		"277057": {
+			"committees": [
+				{
+					"abbr": "LIBE",
+					"name": "Civil Liberties, Justice and Home Affairs",
+					"role": "Substitute",
+					"start": "2026-05-19"
+				},
+				{
+					"abbr": "SANT",
+					"name": "Subcommittee on Public Health",
+					"role": "Member",
+					"start": "2026-05-19"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-UK",
+					"name": "Delegation to the EU-UK Parliamentary Partnership Assembly",
+					"role": "Substitute",
+					"start": "2026-09-17"
+				}
+			]
+		},
+		"277178": {
+			"committees": [
+				{
+					"abbr": "LIBE",
+					"name": "Civil Liberties, Justice and Home Affairs",
+					"role": "Substitute",
+					"start": "2026-04-24"
+				},
+				{
+					"abbr": "ITRE",
+					"name": "Industry, Research and Energy",
+					"role": "Member",
+					"start": "2026-04-27"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-IR",
+					"name": "Delegation for relations with Iran",
+					"role": "Member",
+					"start": "2026-06-17"
+				}
+			]
+		},
+		"277777": {
+			"committees": [
+				{
+					"abbr": "FEMM",
+					"name": "Women's Rights and Gender Equality",
+					"role": "Member",
+					"start": "2026-06-15"
+				},
+				{
+					"abbr": "AFCO",
+					"name": "Constitutional Affairs",
+					"role": "Member",
+					"start": "2026-07-15"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DCAB",
+					"name": "DCAB",
+					"role": "Substitute",
+					"start": "2026-06-12"
+				},
+				{
+					"abbr": "D-TR",
+					"name": "Delegation to the EU-Türkiye Joint Parliamentary Committee",
+					"role": "Substitute",
+					"start": "2026-06-12"
+				},
+				{
+					"abbr": "DMED",
+					"name": "Delegation to the Parliamentary Assembly of the Union for the Mediterranean",
+					"role": "Member",
+					"start": "2026-06-15"
+				},
+				{
+					"abbr": "DACP",
+					"name": "Delegation to the ACP-EU Joint Parliamentary Assembly",
+					"role": "Substitute",
+					"start": "2026-06-12"
+				},
+				{
+					"abbr": "DMAS",
+					"name": "Delegation for relations with the Mashreq countries",
+					"role": "Member",
+					"start": "2026-06-15"
+				}
+			]
+		},
+		"278406": {
+			"committees": [
+				{
+					"abbr": "EMPL",
+					"name": "Employment and Social Affairs",
+					"role": "Substitute",
+					"start": "2026-07-03"
+				},
+				{
+					"abbr": "PETI",
+					"name": "Petitions",
+					"role": "Member",
+					"start": "2026-07-06"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-ZA",
+					"name": "Delegation for relations with South Africa",
+					"role": "Member",
+					"start": "2026-07-06"
+				}
+			]
+		},
+		"278815": {
+			"committees": [
+				{
+					"abbr": "ECON",
+					"name": "Economic and Monetary Affairs",
+					"role": "Member",
+					"start": "2026-07-06"
+				},
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Substitute",
+					"start": "2026-07-02"
+				},
+				{
+					"abbr": "FISC",
+					"name": "Tax Matters",
+					"role": "Substitute",
+					"start": "2026-07-02"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "D-CN",
+					"name": "Delegation for relations with the People's Republic of China",
+					"role": "Substitute",
+					"start": "2026-07-02"
+				},
+				{
+					"abbr": "D-US",
+					"name": "Delegation for relations with the United States",
+					"role": "Substitute",
+					"start": "2026-07-02"
+				}
+			]
+		},
+		"280663": {
+			"committees": [
+				{
+					"abbr": "DROI",
+					"name": "Human Rights",
+					"role": "Member",
+					"start": "2026-10-05"
+				},
+				{
+					"abbr": "EMPL",
+					"name": "Employment and Social Affairs",
+					"role": "Member",
+					"start": "2026-10-05"
+				},
+				{
+					"abbr": "AFET",
+					"name": "Foreign Affairs",
+					"role": "Substitute",
+					"start": "2026-09-30"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DSCA",
+					"name": "Delegation to the EU-Armenia Parliamentary Partnership Committee, the EU-Azerbaijan Parliamentary Cooperation Committee and the EU-Georgia Parliamentary Association Committee",
+					"role": "Member",
+					"start": "2026-10-05"
+				},
+				{
+					"abbr": "D-IN",
+					"name": "Delegation for relations with India",
+					"role": "Substitute",
+					"start": "2026-09-30"
+				}
+			]
+		}
+	}
+}
