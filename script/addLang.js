@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 const fs = require('fs');
-const https = require('https');
+const fetch = require('node-fetch');
 const { parseString } = require('xml2js');
 
 const jsonFilePath = "./data/meps.json";
@@ -21,21 +21,20 @@ async function updateMEPsWithLang(url, langCode = 'XX') {
 
 
   } catch (error) {
-    console.error('Error:', error.message);
+    // The EP CDN answers 403 (HTML) to requests without a User-Agent, which
+    // node-fetch sends; parsing that page is what produced the old
+    // "Unexpected close tag" noise.
+    console.error('[addLang] ' + error.message);
     return 0;
   }
   return processed;
 }
 
 // Helper function to fetch XML
-function fetchXml(url) {
-  return new Promise((resolve, reject) => {
-    https.get(url, (res) => {
-      let data = '';
-      res.on('data', (chunk) => data += chunk);
-      res.on('end', () => resolve(data));
-    }).on('error', reject);
-  });
+async function fetchXml(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+  return res.text();
 }
 
 // Helper function to parse XML
@@ -70,7 +69,12 @@ const main = module.exports = async function main(fn) {
 
  processed += await updateMEPsWithLang('https://www.europarl.europa.eu/meps/en/download/advanced/xml?name=&euPoliticalGroupBodyRefNum=&countryCode=BE&constituency=Coll%C3%A8ge+%C3%A9lectoral+germanophone&bodyType=ALL', 'fr'); //German -> French
 
-    fs.writeFileSync(jsonFilePath, JSON.stringify(mepsJson));
+    console.log(`[addLang] tagged ${processed} MEPs with a language`);
+    if (!processed) {
+      console.error('[addLang] nothing tagged, data/meps.json left unchanged');
+      return fn(null, 0);
+    }
+    fs.writeFileSync(jsonFilePath, JSON.stringify(mepsJson, null, "\t"));
     console.log(`Successfully updated ${jsonFilePath}`);
 		fn(null, processed);
 
