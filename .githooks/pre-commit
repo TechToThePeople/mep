@@ -1,0 +1,3 @@
+#!/bin/sh
+# Guardrail: the node --test suite runs on every commit (finishes in ~150ms).
+npm test --silent || { echo "tests failed - commit blocked"; exit 1; }
