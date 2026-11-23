@@ -57,12 +57,13 @@ const toGenderMap = function(lists) {
 	return map;
 };
 
-const collectGenders = async function() {
+const collectGenders = async function(client) {
+	const fetchJson = client || get;
 	const lists = {};
 	for (const gender of Object.keys(SEXES)) {
 		const ids = [];
 		for (let offset = 0; ; offset += PAGE) {
-			const body = await get(API + "/meps/show-current?gender=" + gender +
+			const body = await fetchJson("/meps/show-current?gender=" + gender +
 				"&limit=" + PAGE + "&offset=" + offset + "&format=application/ld+json");
 			const page = (body && body.data) || [];
 			page.forEach(function(p) { ids.push(p.identifier); });
@@ -77,7 +78,7 @@ const collectGenders = async function() {
 // body id -> { abbr, name } for bodies the bulk sweep does not cover
 const collectBodyName = async function(id, cache) {
 	if (cache[id]) return cache[id];
-	const body = await get(API + "/corporate-bodies/" + id.replace(/^org\//, "") + "?format=application/ld+json");
+	const body = await get("/corporate-bodies/" + id.replace(/^org\//, "") + "?format=application/ld+json");
 	const org = (body && body.data && body.data[0]) || {};
 	const abbr = org.label || id;
 	cache[id] = {
@@ -91,7 +92,7 @@ const collectBodyName = async function(id, cache) {
 const collectBodies = async function() {
 	const bodies = {};
 	for (let offset = 0; ; offset += PAGE) {
-		const body = await get(API + "/corporate-bodies/show-current?limit=" + PAGE +
+		const body = await get("/corporate-bodies/show-current?limit=" + PAGE +
 			"&offset=" + offset + "&format=application/ld+json");
 		const page = (body && body.data) || [];
 		page.forEach(function(b) { bodies[b.id] = { abbr: b.label, name: NAMES[b.label] || b.label }; });
@@ -114,7 +115,7 @@ const missingIds = function() {
 const collectMembers = async function(ids, bodies) {
 	const members = {};
 	for (const id of ids) {
-		const body = await get(API + "/meps/" + id + "?format=application/ld+json");
+		const body = await get("/meps/" + id + "?format=application/ld+json");
 		const person = body && body.data && body.data[0];
 		if (!person) {
 			console.log("[openData] no open data for MEP %s", id);
@@ -162,5 +163,6 @@ const main = module.exports = async function main(fn) {
 };
 
 main.toGenderMap = toGenderMap;
+main.collectGenders = collectGenders;
 
 if (require.main === module) main(function(err) { if (err) throw err; });
