@@ -402,8 +402,9 @@ process.exit(1);
 						};
 					}).shift(),
 					
-					// filter and format eugroup
-					eugroup: r.Groups.filter(function(v){
+					// the EP full list (mepid) is fetched on every run, parltrack's group can
+					// lag behind a mid-term group switch, so prefer mepid
+					eugroup: (mepid_by_id[r.UserID] || {}).group || r.Groups.filter(function(v){
 						return (v.end[0] === "9"); // if end is ^9999 its active
 					}).map(function(v){
 						if (!Object.hasOwn(eugroups, v.Organization)) {
