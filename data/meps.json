@@ -8138,101 +8138,6 @@
 	},
 	{
 		"meta": {
-			"url": "https://www.europarl.europa.eu/meps/en/23816/name/cv",
-			"updated": "2026-07-24T00:27:10+00:00"
-		},
-		"CV": {
-			"updated": "2026-07-23T00:00:00",
-			"Education (qualifications and diplomas)": [
-				"1991-1993 : Finance and Accountancy College, Finance department",
-				"1993-1998 : Eötvös Loránd University, Humanities Faculty, Department of History and Political Science"
-			],
-			"Professional career": [
-				"1995-2000 : - Member of the Pastoral Council, Archdiocese of Esztergom-Budapest",
-				"1998-2004 : - Director of the Democracy after Communism Foundation"
-			],
-			"National political career": [],
-			"Offices held in a political party or national trade union": [
-				"2015 : Head of Strategy, Fidesz",
-				"2014- ... : National Campaign Manager, Fidesz - Hungarian Civic Alliance",
-				"2009-2010 : National Campaign Manager, Fidesz - Hungarian Civic Alliance",
-				"2004 : National Campaign Manager, Fidesz - Hungarian Civic Alliance",
-				"1996-2005 : President of Fidelitas (Youth organisation of Fidesz)",
-				"1995-2004 : Member of the National Executive Committee of Fidesz",
-				"1988- ... : Member of Fidesz"
-			],
-			"Offices held in a national parliament": [
-				"2002-2004 : Vice-Chair, Fidesz - Hungarian Civic Alliance parliamentary party, Vice-Chair, Committee on Youth and Sport, Leader of Fidesz - Hungarian Civic Alliance youth and sports service",
-				"1998-2004 : Member of Hungarian Parliament, Member of the Committee on Foreign Affairs and of the Committee on Youth and Sport"
-			],
-			"International political career": [],
-			"Offices held in the EU institutions": [
-				"2014- ... : Member of the Committee on Industry, Research and Energy, substitute Member of the Committee on Foreign Affairs, Member of the Delegation for Relations with the Arab Peninsula, substitute Member of the Delegation to the EU-Armenia, EU-Azerbaijan and EU-Georgia Parliamentary Cooperation Committees, substitute Member of the Delegation to the Euronest Parliamentary Assembly.",
-				"2012-2014 : Member of the Committee on Industry, Research and Energy, substitute Member of the Committee on the Internal Market and Consumer Protection, Member of the Delegation to the EU-Armenia, EU-Azerbaijan and EU-Georgia Parliamentary Cooperation Committees, Member of the Delegation to the Euronest Parliamentary Assembly, substitute Member of the Delegation for Relations with the Arab Peninsula",
-				"2009-2011 : Full Member of the Committee on Development, substitute Member of the Committee on Research and Energy, Member of the Delegation to the Euronest Parliamentary Assembly, Substitute Member of the Delegation for Relations with the Arabian Peninsula",
-				"2004-2009 : Member of the Committee on Industry, Research and Energy, substitute Member of the Committee on the Internal Market and Consumer Protection and the Committee on Petitions, Vice-Chair of the Delegation to the EU-Mexico Joint Parliamentary Committee",
-				"2010- ... : Head of the Fidesz Delegation in the European Parliament"
-			]
-		},
-		"Addresses": {
-			"Brussels": {
-				"Phone": "003222845727",
-				"Office": "03M035"
-			}
-		},
-		"active": true,
-		"Birth": {
-			"date": "1972-12-02",
-			"place": "Budapest"
-		},
-		"Gender": "M",
-		"first_name": "András",
-		"last_name": "GYÜRK",
-		"epid": 23816,
-		"dxid": "31ll",
-		"mail": "andras.gyurk@europarl.europa.eu",
-		"activities": {},
-		"since": "2003-04-18",
-		"delegations": [
-			{
-				"start": "2024-09-19",
-				"role": "Substitute",
-				"name": "DASE"
-			},
-			{
-				"start": "2024-09-19",
-				"role": "Substitute",
-				"name": "D-MX"
-			},
-			{
-				"start": "2024-09-19",
-				"role": "Member",
-				"name": "DLAT"
-			}
-		],
-		"staff": [],
-		"committees": [
-			{
-				"start": "2024-07-19",
-				"role": "Member",
-				"name": "ITRE"
-			},
-			{
-				"start": "2025-01-23",
-				"role": "Substitute",
-				"name": "HOUS"
-			}
-		],
-		"constituency": {
-			"start": "2024-07-16",
-			"party": "Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt",
-			"country": "hu",
-			"term": 10
-		},
-		"eugroup": "Patriots"
-	},
-	{
-		"meta": {
 			"url": "http://www.europarl.europa.eu/meps/en/5565/name/cv",
 			"updated": "2024-07-14T22:13:21"
 		},
@@ -29280,102 +29185,6 @@
 	},
 	{
 		"meta": {
-			"url": "https://www.europarl.europa.eu/meps/en/214839/name/cv",
-			"updated": "2026-07-09T00:31:00+00:00"
-		},
-		"CV": {
-			"updated": "2025-04-01T00:00:00",
-			"Education (qualifications and diplomas)": [
-				"2011-2017 : Master’s Degree in Science, Energy Systems Engineering, Uppsala University",
-				"2017 : Master’s Thesis in Engineering, ÅF Industry and Mälarenergi AB"
-			],
-			"Professional career": [
-				"2020- ... : Member of the Advisory Council of the Swedish Energy Markets Inspectorate (Ei)",
-				"2019-2021 : Public and Sustainability Affairs Manager, Northvolt AB",
-				"2017-2019 : Energy Market Specialist, Sweco AB",
-				"2016 : Brussels Trainee, Junior Policy Advisor, Confederation of Swedish Enterprise"
-			],
-			"National political career": [],
-			"Offices held in local government bodies": [
-				"2020-2021 : Vice President, Swedish Centre Party in Stockholm"
-			],
-			"International political career": [],
-			"Offices held in the EU institutions": [
-				"2021- ... : Member of the European Parliament"
-			],
-			"Offices held in other European organisations": [
-				"2021- ... : Vice President, European Forum for Renewable Energy Sources (EUFORES)",
-				"2020 : Task Force Leader: Sustainability, ETIP Batteries Europe"
-			],
-			"Other activities": [
-				"2020- ... : Vice President, Kraftkvinnorna"
-			]
-		},
-		"Addresses": {
-			"Brussels": {
-				"Phone": "003222845867",
-				"Office": "10G250"
-			}
-		},
-		"active": true,
-		"Birth": {
-			"date": "1992-11-11",
-			"place": "Västerås"
-		},
-		"Gender": "F",
-		"first_name": "Emma",
-		"last_name": "WIESNER",
-		"epid": 214839,
-		"dxid": "tjw31",
-		"Twitter": "emmawiesner",
-		"mail": "emma.wiesner@europarl.europa.eu",
-		"activities": {},
-		"since": "2021-02-04",
-		"delegations": [
-			{
-				"start": "2024-09-19",
-				"role": "Substitute",
-				"name": "OACPS"
-			},
-			{
-				"start": "2024-10-03",
-				"role": "Vice-Chair",
-				"name": "D-JP"
-			}
-		],
-		"staff": [],
-		"committees": [
-			{
-				"start": "2024-07-19",
-				"role": "Substitute",
-				"name": "AGRI"
-			},
-			{
-				"start": "2024-07-19",
-				"role": "Member",
-				"name": "PECH"
-			},
-			{
-				"start": "2025-01-20",
-				"role": "Member",
-				"name": "ENVI"
-			},
-			{
-				"start": "2026-01-21",
-				"role": "Substitute",
-				"name": "ITRE"
-			}
-		],
-		"constituency": {
-			"start": "2024-07-16",
-			"party": "Centerpartiet",
-			"country": "se",
-			"term": 10
-		},
-		"eugroup": "Renew"
-	},
-	{
-		"meta": {
 			"url": "https://www.europarl.europa.eu/meps/en/213330/name/cv",
 			"updated": "2026-07-14T00:30:02+00:00"
 		},
@@ -35836,69 +35645,6 @@
 	},
 	{
 		"meta": {
-			"url": "https://www.europarl.europa.eu/meps/en/257034/name/cv",
-			"updated": "2026-07-03T00:25:03+00:00"
-		},
-		"Addresses": {
-			"Brussels": {
-				"Phone": "003222845241",
-				"Office": "10E254"
-			}
-		},
-		"active": true,
-		"Birth": {
-			"date": "1966-12-08",
-			"place": "adra almeria"
-		},
-		"Gender": "F",
-		"first_name": "Carmen",
-		"last_name": "CRESPO DÍAZ",
-		"epid": 257034,
-		"dxid": "sk5bn",
-		"mail": "mariacarmen.crespodiaz@europarl.europa.eu",
-		"activities": {},
-		"since": "2024-07-16",
-		"delegations": [
-			{
-				"start": "2024-09-19",
-				"role": "Member",
-				"name": "D-CA"
-			}
-		],
-		"staff": [
-			{
-				"start": "2024-07-23",
-				"role": "Member",
-				"name": "CPCO"
-			}
-		],
-		"committees": [
-			{
-				"start": "2024-07-19",
-				"role": "Member",
-				"name": "AGRI"
-			},
-			{
-				"start": "2024-07-23",
-				"role": "Chair",
-				"name": "PECH"
-			},
-			{
-				"start": "2025-01-20",
-				"role": "Substitute",
-				"name": "ENVI"
-			}
-		],
-		"constituency": {
-			"start": "2024-07-16",
-			"party": "Partido Popular",
-			"country": "es",
-			"term": 10
-		},
-		"eugroup": "EPP"
-	},
-	{
-		"meta": {
 			"url": "https://www.europarl.europa.eu/meps/en/257094/name/cv",
 			"updated": "2026-07-03T00:25:06+00:00"
 		},
@@ -37088,7 +36834,7 @@
 			"country": "cz",
 			"term": 10
 		},
-		"eugroup": "NA"
+		"eugroup": "ESN"
 	},
 	{
 		"meta": {
@@ -37462,98 +37208,6 @@
 			"term": 10
 		},
 		"eugroup": "ECR"
-	},
-	{
-		"meta": {
-			"url": "https://www.europarl.europa.eu/meps/en/257035/name/cv",
-			"updated": "2026-06-05T00:26:10+00:00"
-		},
-		"CV": {
-			"updated": "2025-08-08T00:00:00",
-			"Education (qualifications and diplomas)": [
-				"05/09/2008-20/06/2009 : Master’s degree in Business Law (2008-2009) – Centro de Estudios Garrigues",
-				"01/09/2004-20/06/2008 : Law degree – Autonomous University of Madrid",
-				"15/01/2007-20/06/2007 : Various specialist courses in property law and urban planning – Autonomous University of Madrid"
-			],
-			"Professional career": [
-				"01/03/2023-01/07/2025 : General Coordinator – Reformismo21 Foundation",
-				"01/01/2021-31/03/2023 : Public Affairs Director – Lasker Consulting",
-				"01/09/2019-28/01/2021 : Deputy Director of Parliamentary Advice – People’s Party Group in the Congress of Deputies",
-				"05/05/2019-01/09/2019 : Adviser/Speechwriter to the Third Vice-President – Congress of Deputies",
-				"01/11/2018-10/05/2019 : Speechwriter in the President’s office – President’s Cabinet, Congress of Deputies",
-				"31/08/2016-20/07/2018 : Board member – SENASA",
-				"01/05/2015-25/06/2018 : Director of the Department of Education, Culture, Science and Sport – Prime Minister’s Office",
-				"10/05/2014-01/06/2018 : Member of the Unit for Speeches – Prime Minister’s Office",
-				"05/05/2014-01/05/2015 : Adviser to the Department of Education, Culture, Science and Sport – Prime Minister’s Office",
-				"01/06/2012-25/03/2014 : Adviser to the Counsellor’s Office – Regional Ministry of Health, Community of Madrid",
-				"02/01/2012-25/07/2012 : Technical adviser in the Mayor’s Office – Madrid City Council",
-				"05/05/2011-15/01/2012 : Adviser to the Department of Studies and Programmes – People’s Party",
-				"01/02/2010-01/06/2011 : FAES Foundation fellowship",
-				"25/09/2009-15/02/2010 : Lawyer at the VCGH Abogados law firm"
-			],
-			"National political career": [],
-			"Offices held in a political party or national trade union": [
-				"03/07/2025- ... : Deputy Secretary for Sectoral Coordination – People’s Party"
-			],
-			"Offices held in a regional assembly": [
-				"01/06/2023-31/10/2024 : Member and Chair of the Committee on Health – Madrid Assembly"
-			],
-			"International political career": [],
-			"Offices held in an international political party organisation or an international trade union organisation": [
-				"10/06/2024- ... : Spanish Member of the European Parliament – EPP Group"
-			]
-		},
-		"Addresses": {
-			"Brussels": {
-				"Phone": "003222845398",
-				"Office": "10E130"
-			}
-		},
-		"active": true,
-		"Birth": {
-			"date": "1986-12-11",
-			"place": "Madrid"
-		},
-		"Gender": "F",
-		"first_name": "Alma",
-		"last_name": "EZCURRA ALMANSA",
-		"epid": 257035,
-		"dxid": "qk5bp",
-		"mail": "alma.ezcurra@europarl.europa.eu",
-		"activities": {},
-		"since": "2024-07-16",
-		"delegations": [
-			{
-				"start": "2024-10-08",
-				"role": "Substitute",
-				"name": "DLAT"
-			}
-		],
-		"staff": [],
-		"committees": [
-			{
-				"start": "2024-07-19",
-				"role": "Substitute",
-				"name": "LIBE"
-			},
-			{
-				"start": "2024-07-19",
-				"role": "Substitute",
-				"name": "FEMM"
-			},
-			{
-				"start": "2025-07-15",
-				"role": "Substitute",
-				"name": "AFCO"
-			}
-		],
-		"constituency": {
-			"start": "2024-07-16",
-			"party": "Partido Popular",
-			"country": "es",
-			"term": 10
-		},
-		"eugroup": "EPP"
 	},
 	{
 		"meta": {
@@ -43918,7 +43572,7 @@
 			"country": "ro",
 			"term": 10
 		},
-		"eugroup": "NA"
+		"eugroup": "ESN"
 	},
 	{
 		"meta": {
@@ -59418,5 +59072,51 @@
 			"term": 10
 		},
 		"eugroup": "Patriots"
+	},
+	{
+		"Addresses": {
+			"Brussels": {
+				"Phone": "",
+				"Office": ""
+			}
+		},
+		"active": true,
+		"Birth": {
+			"date": "",
+			"place": ""
+		},
+		"Gender": "M",
+		"first_name": "Svante",
+		"last_name": "LINUSSON",
+		"epid": 283380,
+		"dxid": "tlz1z",
+		"mail": "svante.linusson@europarl.europa.eu",
+		"activities": {},
+		"since": "2026-12-15",
+		"delegations": [],
+		"staff": [],
+		"committees": [
+			{
+				"start": "2026-12-16",
+				"role": "Member",
+				"name": "ENVI"
+			},
+			{
+				"start": "2026-12-15",
+				"role": "Substitute",
+				"name": "AGRI"
+			},
+			{
+				"start": "2026-12-15",
+				"role": "Substitute",
+				"name": "ITRE"
+			}
+		],
+		"constituency": {
+			"start": "2026-12-15",
+			"country": "se",
+			"term": 10
+		},
+		"eugroup": "Renew"
 	}
 ]

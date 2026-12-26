@@ -1,4 +1,5 @@
 dxid,country,first_name,last_name,email,birthdate,gender,eugroup,party,phone,office,committee,substitute,delegation,twitter,epid,since,AFCO,AFET,AGRI,AIDA,ANIT,BECA,BUDG,CONT,COVI,CULT,DEVE,DROI,ECON,EMPL,ENVI,EUDS,FEMM,FISC,HOUS,IMCO,ING2,INGE,INTA,ITRE,JURI,LIBE,PECH,PEGA,PETI,REGI,SANT,SEDE,TRAN
+tlz1z,se,Svante,LINUSSON,svante.linusson@europarl.europa.eu,,M,Renew,,,,ENVI,"AGRI|ITRE",,,283380,2026-12-15,,,S,,,,,,,,,,,,M,,,,,,,,,S,,,,,,,,,
 dlxd1,hu,Balázs,ORBÁN,balazs.orban@europarl.europa.eu,,M,Patriots,Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt,,,"DROI|EMPL",AFET,DSCA,,280663,2026-09-18,,S,,,,,,,,,,M,,M,,,,,,,,,,,,,,,,,,,
 vlvl9,nl,Ufuk,KÂHYA,ufuk.kahya@europarl.europa.eu,1988-01-19,M,Greens/EFA,Progressief Nederland,003222845365,06F356,ECON,"ENVI|FISC",,,278815,2026-06-30,,,,,,,,,,,,,M,,S,,,S,,,,,,,,,,,,,,,
 xlt6j,de,Norbert,HERHAMMER,norbert.herhammer@europarl.europa.eu,1975-04-08,M,EPP,Christlich Demokratische Union Deutschlands,003222845791,15E157,PETI,EMPL,D-ZA,,278406,2026-06-11,,,,,,,,,,,,,,S,,,,,,,,,,,,,,,M,,,,
@@ -70,7 +71,7 @@ _k5fh,it,Roberto,VANNACCI,roberto.vannacci@europarl.europa.eu,1968-10-20,M,ESN,F
 7k5fc,it,Matteo,RICCI,matteo.ricci@europarl.europa.eu,1974-07-18,M,S&D,Partito Democratico,003222845809,15G246,TRAN,ENVI,D-CN,,257121,2024-07-16,,,,,,,,,,,,,,,S,,,,,,,,,,,,,,,,,,V
 9k5fb,ro,Diana,IOVANOVICI ŞOŞOACĂ,diana.iovanovicisosoaca@europarl.europa.eu,1975-11-13,F,NA,S.O.S. România,003222845724,03F142,ITRE,FEMM,"D-CN|DMED",,257120,2024-07-16,,,,,,,,,,,,,,,,,S,,,,,,,M,,,,,,,,,
 ck5d9,ro,Şerban Dimitrie,STURDZA,serban.dimitrie.sturdza@europarl.europa.eu,1967-03-30,M,ECR,Partidul Acțiunea Conservatoare,003222845927,00U028,REGI,"AFET|CONT","D-BR|DMAG|DLAT|DSAS",,257119,2024-07-16,,S,,,,,,S,,,,,,,,,,,,,,,,,,,,,,M,,,
-fk5d8,ro,Luis-Vicențiu,LAZARUS,luis.lazarus@europarl.europa.eu,1967-03-12,M,NA,Dreptate și Frăție,003222845836,03F158,TRAN,AGRI,"D-US|DKOR",,257118,2024-07-16,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,M
+fk5d8,ro,Luis-Vicențiu,LAZARUS,luis.lazarus@europarl.europa.eu,1967-03-12,M,ESN,Dreptate și Frăție,003222845836,03F158,TRAN,AGRI,"D-US|DKOR",,257118,2024-07-16,,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,M
 hk5d7,ro,Adrian-George,AXINIA,adrian-george.axinia@europarl.europa.eu,1977-10-18,M,ECR,Alianța pentru Unirea Românilor,003222845269,00U023,TRAN,"PETI|ENVI","DPAL|DEPA|D-IN",,257117,2024-07-16,,,,,,,,,,,,,,,S,,,,,,,,,,,,,,S,,,,M
 kk5d6,ro,Georgiana,TEODORESCU,georgiana.teodorescu@europarl.europa.eu,1985-08-19,F,ECR,Alianța pentru Unirea Românilor,003222845931,00U036,"LIBE|HOUS|EMPL","ITRE|AGRI",D-CN,,257116,2024-07-16,,,S,,,,,,,,,,,V,,,,,M,,,,,S,,M,,,,,,,
 mk5d5,ro,Gheorghe,PIPEREA,gheorghe.piperea@europarl.europa.eu,1970-03-01,M,ECR,Alianța pentru Unirea Românilor,003222845916,00U020,IMCO,"AFCO|JURI","OACPS|DPAC",,257115,2024-07-16,S,,,,,,,,,,,,,,,,,,,M,,,,,S,,,,,,,,
@@ -149,8 +150,6 @@ ck5bv,es,Nicolás,PASCUAL DE LA PARTE,nicolas.pascualdelaparte@europarl.europa.e
 gk5bt,es,Elena,NEVADO DEL CAMPO,elena.nevadodelcampo@europarl.europa.eu,1967-01-26,F,EPP,Partido Popular,003222845779,10E154,"REGI|SANT|PETI",FEMM,"DLAT|DCAM",,257039,2024-07-16,,,,,,,,,,,,,,,,,S,,,,,,,,,,,,M,M,M,,
 jk5bs,dk,Sigrid,FRIIS,sigrid.friis@europarl.europa.eu,1994-10-20,F,Renew,Det Radikale Venstre,003222845376,09G116,ITRE,ENVI,,,257038,2024-07-16,,,,,,,,,,,,,,,S,,,,,,,,,M,,,,,,,,,
 lk5br,pl,Michał,KOBOSKO,michal.kobosko@europarl.europa.eu,1968-04-15,M,Renew,Unia Centrum,003222845523,10G340,"ITRE|PETI",AFET,D-BY,,257037,2024-07-16,,S,,,,,,,,,,,,,,,,,,,,,,M,,,,,M,,,,
-qk5bp,es,Alma,EZCURRA ALMANSA,alma.ezcurra@europarl.europa.eu,1986-12-11,F,EPP,Partido Popular,003222845398,10E130,,"LIBE|FEMM|AFCO",,,257035,2024-07-16,S,,,,,,,,,,,,,,,,S,,,,,,,,,S,,,,,,,
-sk5bn,es,Carmen,CRESPO DÍAZ,mariacarmen.crespodiaz@europarl.europa.eu,1966-12-08,F,EPP,Partido Popular,003222845241,10E254,"AGRI|PECH",ENVI,D-CA,,257034,2024-07-16,,,M,,,,,,,,,,,,S,,,,,,,,,,,,C,,,,,,
 vk5bm,dk,Niels Flemming,HANSEN,niels.hansen@europarl.europa.eu,1974-05-16,M,EPP,Det Konservative Folkeparti,003222845508,08E258,"ITRE|ENVI",SANT,D-IN,,257033,2024-07-16,,,,,,,,,,,,,,,M,,,,,,,,,M,,,,,,,S,,
 xk5bl,pl,Kamila,GASIUK-PIHOWICZ,kamila.gasiuk-pihowicz@europarl.europa.eu,1983-05-08,F,EPP,Koalicja Obywatelska,003222845412,12E101,IMCO,"AFCO|ITRE",D-US,,257032,2024-07-16,S,,,,,,,,,,,,,,,,,,,V,,,,S,,,,,,,,,
 zk5bk,pl,Dariusz,JOŃSKI,dariusz.jonski@europarl.europa.eu,1979-01-12,M,EPP,Koalicja Obywatelska,003222845947,13E153,"PETI|TRAN",INTA,"DCAB|OACPS",,257031,2024-07-16,,,,,,,,,,,,,,,,,,,,,,,S,,,,,,M,,,,M
@@ -300,7 +299,7 @@ _k444,gr,Nikolaos,ANADIOTIS,nikolaos.anadiotis@europarl.europa.eu,1983-02-10,M,N
 1k443,hu,Viktória,FERENC,viktoria.ferenc@europarl.europa.eu,1984-06-12,F,Patriots,Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt,003222845742,03M015,"FEMM|ENVI|SANT",AFET,"D-UA|DEPA",,256857,2024-07-16,,S,,,,,,,,,,,,,M,,M,,,,,,,,,,,,,,M,,
 9k44_,cz,Klara,DOSTALOVA,klara.dostalova@europarl.europa.eu,1971-03-13,F,Patriots,ANO 2011,003222845718,04M099,"REGI|IMCO|HOUS",,"D-US|DAFR|OACPS",,256853,2024-07-16,,,,,,,,,,,,,,,,,,,M,M,,,,,,,,,,M,,,
 ck44z,cz,Nikola,BARTŮŠEK,nikola.bartusek@europarl.europa.eu,1985-05-11,F,ECR,Independent,003222845252,07F155,EMPL,LIBE,,,256852,2024-07-16,,,,,,,,,,,,,,M,,,,,,,,,,,,S,,,,,,,
-fk44y,cz,Ondřej,DOSTÁL,ondrej.dostal@europarl.europa.eu,,M,NA,Independent,003222845591,03K076,"ENVI|SANT",,"DASE|D-RU",dostalondrejmep,256851,2024-07-16,,,,,,,,,,,,,,,M,,,,,,,,,,,,,,,,M,,
+fk44y,cz,Ondřej,DOSTÁL,ondrej.dostal@europarl.europa.eu,,M,ESN,Independent,003222845591,03K076,"ENVI|SANT",,"DASE|D-RU",dostalondrejmep,256851,2024-07-16,,,,,,,,,,,,,,,M,,,,,,,,,,,,,,,,M,,
 qk44t,cz,Danuše,NERUDOVÁ,danuse.nerudova@europarl.europa.eu,1979-01-04,F,EPP,Starostové a nezávisli,003222845767,07F252,"BUDG|FISC","ECON|ENVI","D-IR|DKOR",,256847,2024-07-16,,,,,,,M,,,,,,S,,S,,,M,,,,,,,,,,,,,,,
 sk44s,cz,Ondřej,KOLÁŘ,ondrej.kolar@europarl.europa.eu,1984-03-13,M,EPP,TOP 09,003222845596,07F255,"AFET|DROI","DEVE|LIBE|EUDS",DEPA,,256846,2024-07-16,,M,,,,,,,,,S,M,,,,S,,,,,,,,,,S,,,,,,,
 vk44r,cz,Ondřej,KRUTÍLEK,ondrej.krutilek@europarl.europa.eu,1981-04-30,M,ECR,Občanská demokratická strana,003222845673,04U009,ITRE,"TRAN|SANT",DKOR,,256845,2024-07-16,,,,,,,,,,,,,,,,,,,,,,,,M,,,,,,,S,,S
@@ -353,7 +352,6 @@ jj1_l,cz,Jaroslav,BŽOCH,jaroslav.bzoch@europarl.europa.eu,1983-11-30,M,Patriots
 _j1zc,be,Sophie,WILMÈS,sophie.wilmes@europarl.europa.eu,1975-01-15,F,Renew,Mouvement Réformateur,003222845789,10G304,LIBE,ITRE,D-US,,220801,2024-07-16,,,,,,,,,,,,,,,,,,,,,,,,S,,M,,,,,,,
 _j0vg,si,Matej,TONIN,matej.tonin@europarl.europa.eu,1983-07-30,M,EPP,Nova Slovenija – Krščanski demokrati,003222845833,14E242,ITRE,"AFET|SEDE","D-TR|DLAT",,219652,2024-07-16,,S,,,,,,,,,,,,,,,,,,,,,,M,,,,,,,,S,
 xj_kp,nl,Thijs,REUTEN,thijs.reuten@europarl.europa.eu,,M,S&D,Progressief Nederland,003222845138,12G354,"AFCO|AFET","LIBE|SEDE",D-RS,thijsreuten,218347,2021-04-15,M,M,,,,,,,,,,,,,,,,,,,,,,,,S,,,,,,S,
-tjw31,se,Emma,WIESNER,emma.wiesner@europarl.europa.eu,1992-11-11,F,Renew,Centerpartiet,003222845867,10G250,"PECH|ENVI","AGRI|ITRE",D-JP,emmawiesner,214839,2021-02-04,,,S,,,,,,,,,,,,M,,,,,,,,,S,,,M,,,,,,
 njvnx,hu,Ernő,SCHALLER-BAROSS,erno.schaller-baross@europarl.europa.eu,,M,Patriots,Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt,003222845871,03M023,"AFCO|IMCO","JURI|EUDS",D-US,,213330,2021-01-10,M,,,,,,,,,,,,,,,S,,,,M,,,,,S,,,,,,,,
 sjrwv,pt,Marta,TEMIDO,marta.temido@europarl.europa.eu,1974-03-02,F,S&D,Partido Socialista,003222845223,13G209,"AFET|DROI|ENVI","AGRI|SANT","D-IL|DMED",,210480,2024-07-16,,M,S,,,,,,,,,V,,,M,,,,,,,,,,,,,,,,S,,
 hjp4x,be,Sara,MATTHIEU,sara.matthieu@europarl.europa.eu,1981-05-21,F,Greens/EFA,Groen,003222845237,04F265,ITRE,"EMPL|ENVI",DSAS,msaraswati,208722,2020-10-08,,,,,,,,,,,,,,S,S,,,,,,,,,M,,,,,,,,,
@@ -697,7 +695,6 @@ q3g8,de,Ruth,FIRMENICH,ruth.firmenich@europarl.europa.eu,1964-08-24,F,NA,Bündni
 l2ps,es,Ana,MIRANDA PAZ,ana.miranda@europarl.europa.eu,1971-05-02,F,Greens/EFA,Bloque Nacionalista Galego,003222845293,04E252,"DEVE|PECH|PETI",REGI,DLAT,anamirandapaz,24942,2012-01-01,,,,,,,,,,,M,,,,,,,,,,,,,,,,M,,M,S,,,
 v2n4,be,Pascal,ARIMONT,pascal.arimont@europarl.europa.eu,1974-09-25,M,EPP,Christlich Soziale Partei,003222845778,08E153,"EMPL|REGI|ENVI",,D-US,pascal_arimont,24922,2014-07-01,,,,,,,,,,,,,,M,M,,,,,,,,,,,,,,,M,,,
 t1m6,sk,Monika,BEŇOVÁ,monika.benova@europarl.europa.eu,1968-08-15,F,NA,SMER-Sociálna demokracia,003222845160,03M083,SANT,"ITRE|HOUS","DMAS|DMED",monikaflabenova,23868,2003-04-30,,,,,,,,,,,,,,,,,,,S,,,,,S,,,,,,,M,,
-31ll,hu,András,GYÜRK,andras.gyurk@europarl.europa.eu,1972-12-02,M,Patriots,Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt,003222845727,03M035,ITRE,HOUS,DLAT,,23816,2003-04-18,,,,,,,,,,,,,,,,,,,S,,,,,M,,,,,,,,,
 x1kq,pl,Adam,BIELAN,adam.bielan@europarl.europa.eu,1974-09-12,M,ECR,Prawo i Sprawiedliwość,003222845278,07U036,AFET,"ITRE|SEDE","DASE|D-JP",adambielan,23788,2003-04-23,,M,,,,,,,,,,,,,,,,,,,,,,S,,,,,,,,S,
 b1kh,pl,Janusz,LEWANDOWSKI,janusz.lewandowski@europarl.europa.eu,1951-06-13,M,EPP,Koalicja Obywatelska,003222845242,13E115,BUDG,"CONT|ECON","DMER|DLAT",j_lewandowski,23781,2003-04-23,,,,,,,V,S,,,,,S,,,,,,,,,,,,,,,,,,,,
 j1gy,cz,Kateřina,KONEČNÁ,katerina.konecna@europarl.europa.eu,1981-01-20,F,Patriots,Komunistická strana Čech a Moravy,003222845168,03K070,IMCO,"ENVI|SANT|INTA","D-CN|DAFR|OACPS",konecna_k,23699,2003-04-23,,,,,,,,,,,,,,,S,,,,,M,,,S,,,,,,,,S,,

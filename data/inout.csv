@@ -1,4 +1,8 @@
 fullName,country,id,leg,start,end,file,eugroup,party
+Carmen CRESPO DÍAZ,ES,257034,10,2024-07-16,2026-12-22,outgoing,EPP,Partido Popular
+Alma EZCURRA ALMANSA,ES,257035,10,2024-07-16,2026-12-22,outgoing,EPP,Partido Popular
+András GYÜRK,HU,23816,10,2024-07-16,2026-12-11,outgoing,PfE,Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt
+Emma YTTERELL,SE,214839,10,2024-07-16,2026-12-03,outgoing,Renew,Centerpartiet
 Laurent CASTILLO,FR,256921,10,2024-07-16,2026-09-26,outgoing,PfE,Union des droites pour la République
 Pál SZEKERES,HU,256855,10,2024-07-16,2026-09-13,outgoing,PfE,Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt
 Sebastian EVERDING,DE,256961,10,2024-07-16,2026-09-12,outgoing,The Left,PARTEI MENSCH KLIMA TIERSCHUTZ
@@ -54,3 +58,4 @@ Robert GABEL,DE,198471,10,2026-09-18,,incoming,The Left,PARTEI MENSCH KLIMA TIER
 Balázs ORBÁN,HU,280663,10,2026-09-18,,incoming,PfE,Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt
 Brice HORTEFEUX,FR,5565,10,2026-10-08,,incoming,EPP,Les Républicains
 Antoni COMÍN I OLIVERES,ES,202352,10,2026-10-22,,incoming,NI,Junts i Lliures per Europa
+Svante LINUSSON,SE,283380,10,2026-12-15,,incoming,Renew,

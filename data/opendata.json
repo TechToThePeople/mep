@@ -21,7 +21,6 @@
 		"23699": "F",
 		"23781": "M",
 		"23788": "M",
-		"23816": "M",
 		"23868": "F",
 		"24922": "M",
 		"24942": "F",
@@ -365,7 +364,6 @@
 		"208722": "F",
 		"210480": "F",
 		"213330": "M",
-		"214839": "F",
 		"218347": "M",
 		"219652": "M",
 		"220801": "F",
@@ -567,8 +565,6 @@
 		"257031": "M",
 		"257032": "F",
 		"257033": "M",
-		"257034": "F",
-		"257035": "F",
 		"257037": "M",
 		"257038": "F",
 		"257039": "F",
@@ -718,12 +714,33 @@
 		"277777": "M",
 		"278406": "M",
 		"278815": "M",
-		"280663": "M"
+		"280663": "M",
+		"283380": "M"
 	},
 	"members": {
 		"5565": {
-			"committees": [],
-			"delegations": []
+			"committees": [
+				{
+					"abbr": "AFCO",
+					"name": "Constitutional Affairs",
+					"role": "Member",
+					"start": "2026-12-14"
+				}
+			],
+			"delegations": [
+				{
+					"abbr": "DMAG",
+					"name": "Delegation for relations with the Maghreb countries and the Arab Maghreb Union, including the EU-Morocco, EU-Tunisia and EU-Algeria Joint Parliamentary Committees",
+					"role": "Member",
+					"start": "2026-12-14"
+				},
+				{
+					"abbr": "DMED",
+					"name": "Delegation to the Parliamentary Assembly of the Union for the Mediterranean",
+					"role": "Member",
+					"start": "2026-12-14"
+				}
+			]
 		},
 		"40224": {
 			"committees": [
@@ -1705,6 +1722,29 @@
 					"start": "2026-09-30"
 				}
 			]
+		},
+		"283380": {
+			"committees": [
+				{
+					"abbr": "ENVI",
+					"name": "Committee on the Environment, Climate and Food Safety",
+					"role": "Member",
+					"start": "2026-12-16"
+				},
+				{
+					"abbr": "AGRI",
+					"name": "Agriculture and Rural Development",
+					"role": "Substitute",
+					"start": "2026-12-15"
+				},
+				{
+					"abbr": "ITRE",
+					"name": "Industry, Research and Energy",
+					"role": "Substitute",
+					"start": "2026-12-15"
+				}
+			],
+			"delegations": []
 		}
 	}
 }

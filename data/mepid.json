@@ -168,14 +168,6 @@
 		"seat": null
 	},
 	{
-		"id": 23816,
-		"firstName": "András",
-		"lastName": "GYÜRK",
-		"group": "Patriots",
-		"country": "hu",
-		"seat": null
-	},
-	{
 		"id": 23868,
 		"firstName": "Monika",
 		"lastName": "BEŇOVÁ",
@@ -2920,14 +2912,6 @@
 		"seat": null
 	},
 	{
-		"id": 214839,
-		"firstName": "Emma",
-		"lastName": "YTTERELL",
-		"group": "Renew",
-		"country": "se",
-		"seat": null
-	},
-	{
 		"id": 218347,
 		"firstName": "Thijs",
 		"lastName": "REUTEN",
@@ -3347,7 +3331,7 @@
 		"id": 256851,
 		"firstName": "Ondřej",
 		"lastName": "DOSTÁL",
-		"group": "NA",
+		"group": "ESN",
 		"country": "cz",
 		"seat": null
 	},
@@ -4544,22 +4528,6 @@
 		"seat": null
 	},
 	{
-		"id": 257034,
-		"firstName": "Carmen",
-		"lastName": "CRESPO DÍAZ",
-		"group": "EPP",
-		"country": "es",
-		"seat": null
-	},
-	{
-		"id": 257035,
-		"firstName": "Alma",
-		"lastName": "EZCURRA ALMANSA",
-		"group": "EPP",
-		"country": "es",
-		"seat": null
-	},
-	{
 		"id": 257037,
 		"firstName": "Michał",
 		"lastName": "KOBOSKO",
@@ -5187,7 +5155,7 @@
 		"id": 257118,
 		"firstName": "Luis-Vicențiu",
 		"lastName": "LAZARUS",
-		"group": "NA",
+		"group": "ESN",
 		"country": "ro",
 		"seat": null
 	},
@@ -5757,6 +5725,14 @@
 		"lastName": "ORBÁN",
 		"group": "Patriots",
 		"country": "hu",
+		"seat": null
+	},
+	{
+		"id": 283380,
+		"firstName": "Svante",
+		"lastName": "LINUSSON",
+		"group": "Renew",
+		"country": "se",
 		"seat": null
 	}
 ]
